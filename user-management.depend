@@ -1,0 +1,16 @@
+# depslib dependency file v1.0
+1754599483 source:c:\users\lenovo yoga\desktop\cours\langage c\projets\user-management\main.c
+	"header.h"
+
+1754599206 source:c:\users\lenovo yoga\desktop\cours\langage c\projets\user-management\user.c
+	"header.h"
+
+1754600135 c:\users\lenovo yoga\desktop\cours\langage c\projets\user-management\user.h
+
+1754599132 c:\users\lenovo yoga\desktop\cours\langage c\projets\user-management\header.h
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<time.h>
+	"user.h"
+
